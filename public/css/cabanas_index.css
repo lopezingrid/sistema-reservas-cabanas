@@ -1,0 +1,105 @@
+/* ========================================== */
+/* PALETA NEUTRA CON BORDES PASTEL EN BOTONES */
+/* ========================================== */
+
+/* Fondo gris ultra claro (descansa la vista) */
+body {
+  background-color: #f8fafc !important;
+  color: #0f172a;
+}
+
+/* Tarjetas de Cabaña (Blanco puro con borde fino) */
+.card-cabana {
+  background-color: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-cabana:hover {
+  border-color: #cbd5e1 !important;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03) !important;
+}
+
+.card-cabana .card-title a {
+  color: #0f172a;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.card-cabana .card-title a:hover {
+  color: #2563eb;
+}
+
+/* Contenedor del Ícono de la Cabaña */
+.icono-cabana-bg {
+  background-color: #f1f5f9 !important;
+  color: #475569 !important;
+  border: 1px solid #e2e8f0;
+}
+
+/* Badges de Estado Desaturadas y Limpias */
+.badge-disponible {
+  background-color: #ecfdf5 !important;
+  color: #047857 !important;
+  border: 1px solid #a7f3d0 !important;
+}
+
+.badge-inactiva {
+  background-color: #fef2f2 !important;
+  color: #b91c1c !important;
+  border: 1px solid #fecdd3 !important;
+}
+
+/* ========================================== */
+/* BOTONES: BASE GRIS CON BORDES PASTEL       */
+/* ========================================== */
+
+/* Fondo base claro común para reposo */
+.btn-historial-pastel,
+.btn-editar-pastel,
+.btn-borrar-pastel {
+  background-color: #f8fafc !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+/* 1. Historial: Borde Celeste Pastel -> Relleno Celeste Pastel al Hover */
+.btn-historial-pastel {
+  border: 1px solid #bae6fd !important;
+  color: #0369a1 !important;
+}
+
+.btn-historial-pastel:hover {
+  background-color: #e0f2fe !important;
+  border-color: #7dd3fc !important;
+  color: #075985 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(3, 105, 161, 0.12) !important;
+}
+
+/* 2. Editar: Borde Lavanda Pastel -> Relleno Lavanda Pastel al Hover */
+.btn-editar-pastel {
+  border: 1px solid #e9d5ff !important;
+  color: #7e22ce !important;
+}
+
+.btn-editar-pastel:hover {
+  background-color: #f3e8ff !important;
+  border-color: #d8b4fe !important;
+  color: #6b21a8 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(126, 34, 206, 0.12) !important;
+}
+
+/* 3. Borrar: Borde Rosa Pastel -> Relleno Rosa/Rojo Pastel al Hover */
+.btn-borrar-pastel {
+  border: 1px solid #fecdd3 !important;
+  color: #be123c !important;
+}
+
+.btn-borrar-pastel:hover {
+  background-color: #ffe4e6 !important;
+  border-color: #fda4af !important;
+  color: #9f1239 !important;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(190, 18, 60, 0.12) !important;
+}

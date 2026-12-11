@@ -1,0 +1,82 @@
+/* Limpia el estilo de la tabla y adapta la tipografía */
+.custom-calendar-container .fc {
+  font-family: "Roboto", sans-serif;
+  color: #0f172a;
+}
+
+/* Grilla con Bordes Visibles Neutros (Tal cual tu EJS) */
+.fc-theme-standard td,
+.fc-theme-standard th,
+.fc-scrollgrid,
+.fc-theme-standard .fc-scrollgrid-section-liquid > td,
+.fc-daygrid-day,
+.fc-timegrid-slot {
+  border-color: #e2e8f0 !important;
+}
+
+/* Fechas y Días (Texto Gris Oscuro) */
+.fc .fc-col-header-cell-cushion,
+.fc .fc-daygrid-day-number,
+.fc .fc-timeline-slot-cushion {
+  color: #475569 !important;
+  text-decoration: none !important;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+/* Columna de Cabañas en el Timeline */
+.fc-datagrid-cell {
+  background-color: #f8fafc !important;
+}
+.fc-datagrid-cell-main {
+  font-weight: 600;
+  color: #334155;
+  padding: 8px !important;
+  font-size: 0.85rem;
+}
+
+/* Estilo de las píldoras de Reservas */
+.fc-event,
+.fc-timeline-event {
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 2px 8px !important;
+  margin: 2px 0 !important;
+  opacity: 0.92;
+  box-shadow: 0 2px 4px rgba(15, 23, 42, 0.05) !important;
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.fc-event:hover,
+.fc-timeline-event:hover {
+  transform: translateY(-1px) scale(1.01);
+  box-shadow: 0 4px 10px rgba(15, 23, 42, 0.12) !important;
+  opacity: 1 !important;
+}
+
+.fc-event-main {
+  font-weight: 600;
+  font-size: 0.8rem !important;
+  letter-spacing: 0.2px;
+  color: #ffffff !important;
+}
+
+/* =========================================
+   RESALTADO DEL DÍA ACTUAL
+   ========================================= */
+
+/* Sombreado de toda la columna del día de hoy */
+.fc .fc-day-today {
+  background-color: #f1f5f9 !important; /* Un gris/celeste muy suavecito que no molesta a la vista */
+}
+
+/* Opcional: Resaltar el numerito del día para que llame más la atención */
+.fc .fc-day-today .fc-daygrid-day-number,
+.fc .fc-day-today .fc-timeline-slot-cushion {
+  color: #0d6efd !important; /* Usa el mismo azul de tu botón "Nueva Reserva" */
+  font-weight: 800;
+  background-color: #e0f2fe; /* Fondea apenitas el número */
+  border-radius: 4px;
+  padding: 2px 6px !important;
+}

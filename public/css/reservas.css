@@ -1,0 +1,22 @@
+/* Estilos para la paginación de reservas */
+
+/* Efecto suave al pasar el mouse por los botones de navegación */
+.paginacion-link:hover {
+  background-color: rgba(25, 135, 84, 0.1) !important;
+  color: #198754 !important;
+}
+
+/* Efecto suave para los números que no están activos */
+.paginacion-numero:hover:not(.bg-success) {
+  background-color: rgba(0, 0, 0, 0.05) !important;
+  color: #000 !important;
+}
+
+/* Opacidad para los botones deshabilitados */
+.page-item.disabled .paginacion-link {
+  color: #a0a0a0 !important;
+  opacity: 0.5;
+  background: transparent !important;
+  pointer-events: none; /* Evita clics */
+}
+

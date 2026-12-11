@@ -1,0 +1,95 @@
+  /* Estilos minimalistas y modernos */
+  .card-form {
+    border: 1px solid #e2e8f0;
+    border-radius: 20px;
+    background-color: #ffffff;
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+  }
+
+  .form-section-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #64748b;
+    text-transform: uppercase;
+    margin-bottom: 0.75rem;
+  }
+
+  .form-control-custom,
+  .form-select-custom {
+    border: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    border-radius: 10px;
+    padding: 0.65rem 0.9rem;
+    font-size: 0.95rem;
+    color: #1e293b;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .form-control-custom:focus,
+  .form-select-custom:focus {
+    background-color: #ffffff;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 4px rgba(59, 130, 246, 0.12);
+    outline: none;
+  }
+
+  .btn-submit {
+    background-color: #3b82f6;
+    color: #ffffff;
+    border: none;
+    border-radius: 12px;
+    padding: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    transition: all 0.2s ease-in-out;
+  }
+
+  .btn-submit:hover {
+    background-color: #2563eb;
+    color: #ffffff;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+  }
+
+  .btn-cancel {
+    border-radius: 12px;
+    padding: 0.75rem;
+    font-weight: 600;
+    color: #64748b;
+    border: 1px solid #cbd5e1;
+    background-color: transparent;
+    transition: all 0.2s ease;
+  }
+
+  .btn-cancel:hover {
+    background-color: #f1f5f9;
+    color: #334155;
+  }
+
+  .btn-delete {
+    border-radius: 12px;
+    padding: 0.75rem;
+    font-weight: 600;
+    color: #ef4444;
+    border: 1px solid #fca5a5;
+    background-color: #fef2f2;
+    transition: all 0.2s ease;
+  }
+
+  .btn-delete:hover {
+    background-color: #fee2e2;
+    color: #dc2626;
+    border-color: #f87171;
+  }
+
+  /* Enlace Volver Atrás (Gris Slate) */
+.btn-volver {
+  color: #475569; /* Tono gris exacto de la imagen */
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-volver:hover {
+  color: #0f172a; /* Se oscurece ligeramente al pasar el mouse */
+  transform: translateX(-2px); /* Pequeño desplazamiento hacia la izquierda */
+}

@@ -1,0 +1,61 @@
+/* Badge Superior Header (Estilo Píldora Pastel Azul) */
+.badge-header {
+  background-color: #dbeafe; /* Celeste pastel suave */
+  color: #1d4ed8;           /* Azul brillante */
+  font-size: 0.85rem;
+  font-weight: 500;
+  border: none;             /* Sin bordes */
+  border-radius: 9999px;    /* Píldora perfecta */
+  padding: 0.4rem 1.25rem;
+  display: inline-block;
+}
+
+/* Enlace Volver Atrás (Gris Slate) */
+.btn-volver {
+  color: #475569; /* Tono gris exacto de la imagen */
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-volver:hover {
+  color: #0f172a; /* Se oscurece ligeramente al pasar el mouse */
+  transform: translateX(-2px); /* Pequeño desplazamiento hacia la izquierda */
+}
+
+/* ==========================================================
+   BOTONES DE ACCIÓN (CON COLOR Y SOMBRAS)
+   ========================================================== */
+/* Botón Principal (Confirmar Reserva) - Azul */
+.btn-submit {
+  background-color: #2563eb;
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+}
+
+.btn-submit:hover {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(37, 99, 235, 0.35);
+}
+
+/* Botón Secundario (Cancelar) - Rojo Pastel / Soft Rose */
+  .btn-cancel {
+    border-radius: 12px;
+    padding: 0.75rem;
+    font-weight: 600;
+    color: #64748b;
+    border: 1px solid #cbd5e1;
+    background-color: transparent;
+    transition: all 0.2s ease;
+  }
+
+  .btn-cancel:hover {
+    background-color: #f1f5f9;
+    color: #334155;
+  }

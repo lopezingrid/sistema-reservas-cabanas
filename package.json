@@ -1,0 +1,42 @@
+{
+  "name": "proyecto-tia-josefina",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "format": "prettier --write \"views/**/*.ejs\" \"**/*.{js,json,md}\"",
+    "format:check": "prettier --check \"views/**/*.ejs\" \"**/*.{js,json,md}\"",
+    "lint": "ejs-lint views/**/*.ejs",
+    "start": "node app.js",
+    "build": "npm install --prefix frontend && npm run build --prefix frontend"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "connect-flash": "^0.1.1",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "dayjs": "^1.11.23",
+    "dotenv": "^17.4.2",
+    "ejs": "^6.0.1",
+    "ejs-mate": "^4.0.0",
+    "express": "^5.2.1",
+    "express-session": "^1.19.0",
+    "fullcalendar": "^6.1.21",
+    "joi": "^18.2.3",
+    "method-override": "^3.0.0",
+    "mongoose": "^9.7.3",
+    "morgan": "^1.11.0",
+    "node-cron": "^4.6.0",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "ejs-lint": "^2.0.1",
+    "prettier": "^3.9.5",
+    "prettier-plugin-ejs": "^1.0.3"
+  }
+}
