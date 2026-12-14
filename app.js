@@ -45,17 +45,19 @@ mongoose
 
 const app = express();
 
-// Configuración de confianza en el proxy para Render (necesario para sesiones/cookies en producción)
-if (process.env.NODE_ENV === "production") {
+const esProduccion =
+  process.env.NODE_ENV === "production" || Boolean(process.env.RENDER);
+
+if (esProduccion) {
   app.set("trust proxy", 1);
 }
 
-// Configuración dinámica de orígenes para CORS y Socket.io
-const origenesPermitidos =
-  process.env.NODE_ENV === "production"
-    ? true
-    : ["http://localhost:5173", "http://localhost:3000"];
-
+// Configuración de orígenes permitidos para CORS y Socket.io
+const origenesPermitidos = [
+  "https://sistema-reservas-cabanas-rho.vercel.app",
+  "http://localhost:5173",
+  "http://localhost:3000",
+];
 // 1. Configuración de CORS en Express
 app.use(
   cors({
@@ -131,8 +133,11 @@ app.use(
     secret: process.env.COOKIE_SECRET || "secreto_tierras_surenas",
     resave: false,
     saveUninitialized: false,
+    proxy: esProduccion,
     cookie: {
       httpOnly: true,
+      secure: esProduccion,
+      sameSite: esProduccion ? "none" : "lax",
       maxAge: 1000 * 60 * 60 * 24 * 7,
     },
   }),
